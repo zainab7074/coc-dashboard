@@ -1,0 +1,178 @@
+{
+  "reg": {
+    "Extra Trees": {
+      "R2": 0.86,
+      "MAE": 4.33,
+      "RMSE": 5.67,
+      "CV_R2": 0.82
+    },
+    "Random Forest": {
+      "R2": 0.837,
+      "MAE": 4.66,
+      "RMSE": 6.13,
+      "CV_R2": 0.789
+    },
+    "XGBoost": {
+      "R2": 0.851,
+      "MAE": 4.7,
+      "RMSE": 5.85,
+      "CV_R2": 0.78
+    }
+  },
+  "cls": {
+    "Extra Trees": {
+      "AUC": 0.949,
+      "CV_AUC": 0.955,
+      "Accuracy": 0.919,
+      "F1": 0.866,
+      "Precision": 0.967,
+      "Recall": 0.784,
+      "CM": [
+        [
+          73,
+          1
+        ],
+        [
+          8,
+          29
+        ]
+      ]
+    },
+    "Random Forest": {
+      "AUC": 0.943,
+      "CV_AUC": 0.953,
+      "Accuracy": 0.901,
+      "F1": 0.841,
+      "Precision": 0.906,
+      "Recall": 0.784,
+      "CM": [
+        [
+          71,
+          3
+        ],
+        [
+          8,
+          29
+        ]
+      ]
+    },
+    "XGBoost": {
+      "AUC": 0.946,
+      "CV_AUC": 0.948,
+      "Accuracy": 0.883,
+      "F1": 0.817,
+      "Precision": 0.853,
+      "Recall": 0.784,
+      "CM": [
+        [
+          69,
+          5
+        ],
+        [
+          8,
+          29
+        ]
+      ]
+    },
+    "Logistic Reg": {
+      "AUC": 0.945,
+      "CV_AUC": 0.944,
+      "Accuracy": 0.901,
+      "F1": 0.845,
+      "Precision": 0.882,
+      "Recall": 0.811,
+      "CM": [
+        [
+          70,
+          4
+        ],
+        [
+          7,
+          30
+        ]
+      ]
+    }
+  },
+  "nfhs6": {
+    "anc_4plus": 65.3,
+    "institutional_births": 91.2,
+    "postnatal_care": 83.4,
+    "women_overweight": 30.7,
+    "women_underweight": 19.3,
+    "child_stunted": 35.5,
+    "child_wasted": 18.7,
+    "child_anaemic": 67.1,
+    "women_anaemic": 57.0,
+    "pregnant_anaemic": 49.7,
+    "clean_fuel": 58.6,
+    "sanitation": 70.2,
+    "electricity": 97.5,
+    "women_literate": 77.2,
+    "caesarean": 21.5,
+    "full_vaccination": 76.0,
+    "menstrual_hygiene": 78.0
+  },
+  "feature_cols": [
+    "child_stunted",
+    "child_wasted",
+    "child_anaemic",
+    "women_anaemic",
+    "pregnant_anaemic",
+    "clean_fuel",
+    "sanitation",
+    "electricity",
+    "water",
+    "women_literate",
+    "women_education",
+    "health_insurance",
+    "teen_pregnancy",
+    "child_marriage",
+    "high_blood_sugar",
+    "high_bp",
+    "women_tobacco",
+    "men_alcohol",
+    "women_overweight",
+    "women_underweight",
+    "iron_folic_100",
+    "full_vaccination",
+    "caesarean",
+    "menstrual_hygiene"
+  ],
+  "nfhs5_means": {
+    "anc_4plus": 60.2,
+    "institutional_births": 88.9,
+    "postnatal_care": 79.0,
+    "child_stunted": 33.2,
+    "child_wasted": 18.4,
+    "child_anaemic": 65.3,
+    "women_anaemic": 55.7,
+    "pregnant_anaemic": 50.3,
+    "clean_fuel": 52.8,
+    "sanitation": 71.3,
+    "electricity": 96.9,
+    "water": 93.7,
+    "women_literate": 73.3,
+    "women_education": 40.8,
+    "health_insurance": 38.5,
+    "teen_pregnancy": 6.1,
+    "child_marriage": 20.6,
+    "high_blood_sugar": 13.6,
+    "high_bp": 22.8,
+    "women_tobacco": 11.1,
+    "men_alcohol": 21.4,
+    "women_overweight": 23.1,
+    "women_underweight": 17.8,
+    "iron_folic_100": 46.1,
+    "full_vaccination": 78.3,
+    "caesarean": 21.7,
+    "menstrual_hygiene": 78.4
+  },
+  "coc_stats": {
+    "mean": 76.0,
+    "min": 18.9,
+    "max": 98.6,
+    "std": 14.3,
+    "n_districts": 555,
+    "n_highrisk": 183
+  }
+}
